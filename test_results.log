@@ -1,0 +1,30 @@
+No files changed, compilation skipped
+
+Ran 6 tests for test/MyToken.t.sol:MyTokenTest
+[PASS] test_Burn() (gas: 32752)
+[PASS] test_InitialState() (gas: 35000)
+[PASS] test_Mint() (gas: 48407)
+[PASS] test_OnlyOwnerCanBurn() (gas: 14058)
+[PASS] test_OnlyOwnerCanMint() (gas: 16536)
+[PASS] test_Transfer() (gas: 48013)
+Suite result: ok. 6 passed; 0 failed; 0 skipped; finished in 1.25ms (485.73µs CPU time)
+
+Ran 10 tests for test/MemeFactory.t.sol:MemeFactoryTest
+[PASS] testDeployMeme() (gas: 449804)
+[PASS] testFeeDistribution() (gas: 576145)
+[PASS] testGetMemeInfo() (gas: 456612)
+[PASS] testInsufficientPayment() (gas: 452849)
+[PASS] testInvalidDeployParameters() (gas: 31140)
+[PASS] testMemeTokenParameters() (gas: 457584)
+[PASS] testMintExceedsTotalSupply() (gas: 655276)
+[PASS] testMintMeme() (gas: 589240)
+[PASS] testMintMemeWithExcessPayment() (gas: 584177)
+[PASS] testMultipleMints() (gas: 643158)
+Suite result: ok. 10 passed; 0 failed; 0 skipped; finished in 1.30ms (1.68ms CPU time)
+
+Ran 2 tests for test/Counter.t.sol:CounterTest
+[PASS] testFuzz_SetNumber(uint256) (runs: 256, μ: 32354, ~: 32354)
+[PASS] test_Increment() (gas: 31851)
+Suite result: ok. 2 passed; 0 failed; 0 skipped; finished in 3.77ms (3.59ms CPU time)
+
+Ran 3 test suites in 5.88ms (6.31ms CPU time): 18 tests passed, 0 failed, 0 skipped (18 total tests)
